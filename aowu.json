@@ -1,5 +1,5 @@
 {
-  "spider": "./jar/aw.png;md5;0b3724abbc756b8911bf54d285818b65",
+  "spider": "./jar/aw.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
   "logo": "./img/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
@@ -449,6 +449,16 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "DjHggg",
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃欢喜┃短剧",
+      "key": "XfdjAmns",
+      "type": 3,
+      "api": "csp_XfdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
       "genre": "shortdrama"
     },
     {
